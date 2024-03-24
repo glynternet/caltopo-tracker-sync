@@ -1,0 +1,22 @@
+# fly.toml app configuration file generated for spot-caltopo-syncer
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'spot-caltopo-syncer'
+primary_region = 'den'
+
+[deploy]
+  strategy = "immediate"
+
+[http_service]
+  auto_stop_machines = false
+  auto_start_machines = false
+  min_machines_running = 1
+  processes = ['app']
+
+[[vm]]
+  size = 'shared-cpu-1x'
+  memory = "256mb" # must be 256mb increments
+  cpus = 1
+  cpu_kind = "shared"
