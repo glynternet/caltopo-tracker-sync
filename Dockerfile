@@ -8,10 +8,10 @@ COPY go.mod ./
 ENV CGO_ENABLED=0
 RUN go mod download && go mod verify
 COPY . .
-RUN go build -v -o /sync .
+RUN go build -v -o /caltopo-tracker-sync ./cmd/caltopo-tracker-sync
 
 FROM scratch
 
-COPY --from=builder /sync /sync
+COPY --from=builder /caltopo-tracker-sync /caltopo-tracker-sync
 COPY --from=builder /etc/ssl/ /etc/ssl/
-CMD ["/sync"]
+CMD ["/caltopo-tracker-sync"]

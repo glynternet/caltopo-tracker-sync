@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Structure captured from a live Garmin inReach MapShare KML feed.
+     Identifying values (name, IMEI, coordinates) have been replaced. -->
+<kml xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>KML Export 1/2/2026 3:04:05 AM</name>
+    <Style id="style_emergency">
+      <IconStyle>
+        <colorMode>normal</colorMode>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/caution.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="linestyle_0000000">
+      <LineStyle>
+        <color>ffff5500</color>
+        <width>1</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>Example Tracker</name>
+      <Placemark>
+        <name>Example Tracker</name>
+        <visibility>true</visibility>
+        <description />
+        <TimeStamp>
+          <when>2026-01-02T09:00:00Z</when>
+        </TimeStamp>
+        <styleUrl>#style_0000000</styleUrl>
+        <ExtendedData>
+          <Data name="Id">
+            <value>100000001</value>
+          </Data>
+          <Data name="Time UTC">
+            <value>1/2/2026 9:00:00 AM</value>
+          </Data>
+          <Data name="Device Type">
+            <value>inReach Mini 2</value>
+          </Data>
+          <Data name="IMEI">
+            <value>000000000000000</value>
+          </Data>
+          <Data name="Latitude">
+            <value>51.100000</value>
+          </Data>
+          <Data name="Longitude">
+            <value>-3.100000</value>
+          </Data>
+          <Data name="Elevation">
+            <value>100.00 m from MSL</value>
+          </Data>
+          <Data name="Velocity">
+            <value>0.0 km/h</value>
+          </Data>
+          <Data name="Course">
+            <value>0.00 ° True</value>
+          </Data>
+          <Data name="Valid GPS Fix">
+            <value>True</value>
+          </Data>
+          <Data name="In Emergency">
+            <value>False</value>
+          </Data>
+          <Data name="Event">
+            <value>Tracking message received.</value>
+          </Data>
+          <Data name="SpatialRefSystem">
+            <value>WGS84</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <extrude>false</extrude>
+          <altitudeMode>absolute</altitudeMode>
+          <coordinates>-3.100000,51.100000,100.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Example Tracker</name>
+        <visibility>true</visibility>
+        <description />
+        <TimeStamp>
+          <when>2026-01-02T11:30:00Z</when>
+        </TimeStamp>
+        <styleUrl>#style_0000000</styleUrl>
+        <ExtendedData>
+          <Data name="Time UTC">
+            <value>1/2/2026 11:30:00 AM</value>
+          </Data>
+          <Data name="Valid GPS Fix">
+            <value>True</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <extrude>false</extrude>
+          <altitudeMode>absolute</altitudeMode>
+          <coordinates>-3.200000,51.200000,150.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Example Tracker</name>
+        <visibility>true</visibility>
+        <description>Example Tracker's track log</description>
+        <styleUrl>#linestyle_0000000</styleUrl>
+        <LineString>
+          <tessellate>true</tessellate>
+          <coordinates>-3.100000,51.100000,100.00 -3.200000,51.200000,150.00</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

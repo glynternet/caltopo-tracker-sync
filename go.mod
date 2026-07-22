@@ -1,3 +1,3 @@
-module github.com/glynternet/spot-caltopo-syncer
+module github.com/glynternet/caltopo-tracker-sync
 
 go 1.22.1
